@@ -98,7 +98,7 @@
     <div class="wrap">
       <div class="section-head"><div class="kicker">Contact</div><h2>Tell us what you're looking for.</h2><p>Complete the form and our team will review your enquiry and get back to you.</p></div>
       <div class="panel">
-        <form id="enquiry-form" action="https://formsubmit.co/ajax/ad2d0c4cef95e99dcf9a293b20abh1a2" method="POST">
+        <form id="enquiry-form" action="https://formsubmit.co/ad2d0c4cef95e99dcf9a293b20abh1a2" method="POST">
           <input type="hidden" name="_subject" value="New website enquiry — EA LEICESTER LTD">
           <input type="hidden" name="_template" value="table">
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -136,36 +136,8 @@
 <footer><div class="wrap foot"><div><strong>EA LEICESTER LTD</strong><br>B2B Research &amp; Lead Generation</div><div>Enquiries: ealeicester.business@gmail.com</div><div>© 2026 EA LEICESTER LTD. All rights reserved.</div></div></footer>
 
 <script>
-  const enquiryForm = document.getElementById('enquiry-form');
-  enquiryForm.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    const button = document.getElementById('submit-enquiry');
-    const status = document.getElementById('form-status');
-    button.disabled = true;
-    button.textContent = 'Sending…';
-    status.className = 'form-status';
-    status.textContent = '';
-    try {
-      const response = await fetch(enquiryForm.action, {
-        method: 'POST',
-        body: new FormData(enquiryForm),
-        headers: { 'Accept': 'application/json' }
-      });
-      const result = await response.json();
-      if (!response.ok || result.success === 'false' || result.success === false) {
-        throw new Error(result.message || 'The form could not be sent.');
-      }
-      enquiryForm.reset();
-      status.className = 'form-status success';
-      status.textContent = 'Thank you — your enquiry has been submitted. We will be in touch.';
-    } catch (error) {
-      status.className = 'form-status error';
-      status.textContent = 'Sorry, the form could not be sent just now. Please try again shortly or email ealeicester.business@gmail.com.';
-    } finally {
-      button.disabled = false;
-      button.textContent = 'Send enquiry';
-    }
-  });
+  // Use FormSubmit's standard HTML POST flow. This avoids browser-side
+  // AJAX/CORS failures on mobile Safari.
 </script>
 
 </body>
