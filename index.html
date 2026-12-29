@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EA LEICESTER LTD provides tailored B2B prospect research to help businesses identify relevant potential customers.">
+  <title>EA LEICESTER LTD | B2B Prospect Research</title>
+  <style>
+    :root{--navy:#101d35;--navy2:#172b4d;--blue:#3978f6;--ink:#182235;--muted:#64748b;--pale:#f4f7fb;--line:#e4eaf2;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em;color:var(--navy);font-size:17px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;align-items:center;gap:26px;font-size:14px;color:#46546a}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;border:1px solid var(--blue);transition:.2s}.btn:hover{filter:brightness(.94);transform:translateY(-1px)}.btn.secondary{background:#fff;color:var(--navy);border-color:#cbd5e1}
+    .hero{background:linear-gradient(120deg,var(--navy),#203c68);color:#fff;padding:92px 0 88px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-100px;top:-160px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+    .hero-inner{position:relative;z-index:1;max-width:760px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:#9dbbff}.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.08;letter-spacing:-.04em;margin:18px 0}.hero p{font-size:18px;color:#d9e4f5;max-width:650px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .secondary{background:transparent;border-color:#7184a2;color:#fff}
+    .trust{padding:20px 0;border-bottom:1px solid var(--line);background:#fff}.trustline{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap;color:#536176;font-size:13px}.trustline strong{color:var(--navy)}
+    section{padding:78px 0}.section-head{max-width:700px;margin-bottom:34px}.kicker{color:var(--blue);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.14em}.section-head h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.035em;line-height:1.15;color:var(--navy);margin:10px 0}.section-head p{color:var(--muted);margin:0;font-size:16px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:15px;padding:25px;background:#fff}.card h3{color:var(--navy);margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0}.icon{width:42px;height:42px;border-radius:11px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-weight:800;margin-bottom:18px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.panel{background:var(--pale);border-radius:18px;padding:30px}.panel h3{margin-top:0;color:var(--navy)}.check{display:flex;gap:12px;margin:15px 0;color:#42516a}.tick{color:var(--blue);font-weight:900}
+    .pricing{background:var(--pale)}.price-card{position:relative}.price{font-size:36px;letter-spacing:-.04em;color:var(--navy);font-weight:800;margin:12px 0 4px}.price small{font-size:14px;color:var(--muted);font-weight:500;letter-spacing:0}.price-card ul{padding-left:18px;color:#536176;min-height:150px}.price-card li{margin:8px 0}.featured{border:2px solid var(--blue);box-shadow:0 12px 35px rgba(40,94,190,.1)}.tag{display:inline-block;background:#eaf1ff;color:#245ac2;border-radius:99px;padding:5px 10px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:3px solid var(--blue);padding:18px 16px;background:var(--pale);border-radius:0 0 12px 12px}.step b{display:block;color:var(--navy);margin-bottom:8px}.step span{color:var(--muted);font-size:14px}
+    .cta{background:var(--navy);color:#fff;border-radius:18px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{margin:0 0 8px;font-size:30px}.cta p{margin:0;color:#cbd7e8}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.form-grid label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:700;color:var(--navy)}.form-grid .full{grid-column:1/-1}.form-grid input,.form-grid select,.form-grid textarea{width:100%;padding:13px 14px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-weight:400}.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus{outline:2px solid #9dbbff;border-color:var(--blue)}.privacy-note,.form-status{font-size:12px;color:var(--muted)}.form-status{font-size:14px;margin-top:12px}.form-status.success{color:#176b45}.form-status.error{color:#b42318}button.btn{cursor:pointer}
+    footer{padding:32px 0;background:#0b1426;color:#aebbd0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#fff}
+    @media(max-width:800px){.navlinks{display:none}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:25px}.steps{grid-template-columns:1fr 1fr}.hero{padding:70px 0}.cta{display:block}.cta .btn{margin-top:20px}}
+    @media(max-width:480px){.wrap{width:min(100% - 30px,1120px)}section{padding:58px 0}.steps{grid-template-columns:1fr}.hero p{font-size:16px}.cta{padding:28px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">EA <span>LEICESTER</span> LTD</a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#process">Our process</a><a href="#pricing">Pricing</a><a href="#about">About</a>
+    </nav>
+    <a class="btn" href="#enquiry">Make an enquiry</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div class="eyebrow">B2B research &amp; lead generation</div>
+      <h1>Find the businesses<br>worth speaking to.</h1>
+      <p>We help businesses identify relevant potential customers through carefully researched company profiles, useful business information and evidence-led prospect lists.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#enquiry">Request a sample</a>
+        <a class="btn secondary" href="#process">See how we work</a>
+      </div>
+    </div>
+  </section>
+  <div class="trust"><div class="wrap trustline"><span><strong>Research-led</strong> prospect selection</span><span><strong>Evidence-based</strong> company information</span><span><strong>Monthly</strong> research options</span></div></div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">What we do</div><h2>More than a list of names.</h2><p>We research businesses individually and explain why they may be relevant to your products or services. The aim is to give your team a more useful starting point for business development.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">01</div><h3>Company research</h3><p>Understand what a business does, where it operates and the services or products it provides.</p></article>
+        <article class="card"><div class="icon">02</div><h3>Prospect identification</h3><p>Find organisations that match agreed industries, locations, company profiles and commercial requirements.</p></article>
+        <article class="card"><div class="icon">03</div><h3>Evidence &amp; fit</h3><p>Record source links, relevant business developments and a clear explanation of potential fit.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background:#f4f7fb">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Our approach</div><h2>A clear, careful research process.</h2><p>We agree what a suitable prospect looks like before research begins, then check the findings before delivery.</p></div>
+      <div class="steps">
+        <div class="step"><b>01. Understand</b><span>We learn about your business, ideal customers and target markets.</span></div>
+        <div class="step"><b>02. Research</b><span>We identify organisations that fit the agreed criteria.</span></div>
+        <div class="step"><b>03. Check</b><span>We review relevance, duplicates, contact routes and supporting sources.</span></div>
+        <div class="step"><b>04. Deliver</b><span>You receive an organised prospect list and a concise research summary.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Monthly research plans</div><h2>Consistent research for your business development.</h2><p>Choose a monthly volume to suit your requirements. We confirm the target profile and delivery schedule before work starts.</p></div>
+      <div class="cards">
+        <article class="card price-card"><h3>Essential</h3><div class="price">£295 <small>/ month</small></div><p>40 researched prospects each month.</p><ul><li>Company profile and website</li><li>Location and industry</li><li>Public business contact details</li><li>Potential fit and source links</li></ul><a class="btn secondary" href="#enquiry">Enquire about Essential</a></article>
+        <article class="card price-card featured"><span class="tag">Recommended</span><h3 style="margin-top:13px">Growth</h3><div class="price">£595 <small>/ month</small></div><p>100 researched prospects each month.</p><ul><li>Everything in Essential</li><li>Decision-makers where identifiable</li><li>Evidence-backed buying signals where available</li><li>Priority ratings</li><li>Monthly research summary</li></ul><a class="btn" href="#enquiry">Enquire about Growth</a></article>
+        <article class="card price-card"><h3>Premium</h3><div class="price">£995 <small>/ month</small></div><p>175 researched prospects each month.</p><ul><li>Everything in Growth</li><li>More detailed company investigations</li><li>Tailored prospect selection</li><li>Commercial opportunity insights</li><li>Detailed monthly delivery report</li></ul><a class="btn secondary" href="#enquiry">Enquire about Premium</a></article>
+      </div>
+      <p style="font-size:12px;color:#64748b;margin-top:20px">Subscriptions are billed monthly in advance. Scope, delivery schedule and cancellation terms are agreed before the subscription begins. Research identifies potential fit; it does not guarantee interest, sales or conversions.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div><div class="kicker">About EA LEICESTER LTD</div><h2 style="font-size:clamp(28px,4vw,42px);line-height:1.15;color:#101d35;letter-spacing:-.035em">A more considered approach to finding potential customers.</h2><p style="color:#64748b">We provide tailored B2B prospect research for businesses that want a clearer view of organisations they may wish to approach. Our focus is on relevance, careful checking and transparent supporting information.</p><p style="color:#64748b">We aim to make prospect research easier to understand and more useful to the teams responsible for business development.</p></div>
+      <div class="panel"><h3>What you can expect</h3><div class="check"><span class="tick">✓</span><span>Research based on criteria agreed with you.</span></div><div class="check"><span class="tick">✓</span><span>Clear source links for material findings.</span></div><div class="check"><span class="tick">✓</span><span>Unknown or unverified information labelled clearly.</span></div><div class="check"><span class="tick">✓</span><span>No promises of guaranteed sales or buying intent.</span></div></div>
+    </div>
+  </section>
+
+  <section id="enquiry">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Contact</div><h2>Tell us what you're looking for.</h2><p>Complete the form and our team will review your enquiry and get back to you.</p></div>
+      <div class="panel">
+        <form id="enquiry-form" action="https://formsubmit.co/ajax/ealeicester.business@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New website enquiry — EA LEICESTER LTD">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form-grid">
+            <label>Your name
+              <input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name">
+            </label>
+            <label>Business name
+              <input name="business" type="text" autocomplete="organization" required maxlength="150" placeholder="Your business">
+            </label>
+            <label>Business email
+              <input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@business.com">
+            </label>
+            <label>Which service are you interested in?
+              <select name="service" required>
+                <option value="">Please select</option>
+                <option>Essential — £295/month</option>
+                <option>Growth — £595/month</option>
+                <option>Premium — £995/month</option>
+                <option>One-off research / not sure yet</option>
+              </select>
+            </label>
+            <label class="full">What type of customers are you looking to reach?
+              <textarea name="message" rows="5" required maxlength="3000" placeholder="Tell us about your products or services, target industries and locations."></textarea>
+            </label>
+          </div>
+          <p class="privacy-note">We will use the details you provide to respond to your enquiry. Please do not include sensitive or confidential information.</p>
+          <button class="btn" id="submit-enquiry" type="submit">Send enquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>EA LEICESTER LTD</strong><br>B2B Research &amp; Lead Generation</div><div>Enquiries: ealeicester.business@gmail.com</div><div>© 2026 EA LEICESTER LTD. All rights reserved. · <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy Notice</a></div></div></footer>
+
+<script>
+  const enquiryForm = document.getElementById('enquiry-form');
+  enquiryForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const button = document.getElementById('submit-enquiry');
+    const status = document.getElementById('form-status');
+    button.disabled = true;
+    button.textContent = 'Sending…';
+    status.className = 'form-status';
+    status.textContent = '';
+    try {
+      const response = await fetch(enquiryForm.action, {
+        method: 'POST',
+        body: new FormData(enquiryForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      const result = await response.json();
+      if (!response.ok || result.success === 'false' || result.success === false) {
+        throw new Error(result.message || 'The form could not be sent.');
+      }
+      enquiryForm.reset();
+      status.className = 'form-status success';
+      status.textContent = 'Thank you — your enquiry has been submitted. We will be in touch.';
+    } catch (error) {
+      status.className = 'form-status error';
+      status.textContent = 'Sorry, the form could not be sent just now. Please try again shortly or email ealeicester.business@gmail.com.';
+    } finally {
+      button.disabled = false;
+      button.textContent = 'Send enquiry';
+    }
+  });
+</script>
+
+</body>
+</html>
